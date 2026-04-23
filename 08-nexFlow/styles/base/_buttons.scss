@@ -1,0 +1,25 @@
+button {
+    border-radius: var(--radius-lg);
+    font-size: var(--font-size-m);
+    font-weight: var(--font-semibold);
+}
+
+.btn-primary {
+    background-color: var(--color-primary-dark);
+    color: var(--color-background);
+    border: 1px solid var(--color-primary-dark-border);
+}
+
+.btn-secondary {
+    background-color: var(--color-background);
+    color: var(--color-text-secondary);
+    border: 1px solid var(--color-secondary);
+}
+
+.btn-topbar {
+    padding: var(--space-xs) var(--space-md);
+}
+
+.btn-standar {
+    padding: var(--space-sd) var(--space-md);
+}

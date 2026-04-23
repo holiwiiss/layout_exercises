@@ -1,16 +1,36 @@
-
 .topbar {
+    width: 100%;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     position: fixed;
-    padding: 0 2rem;
-    height: 72px;
+    inset: 0 0 auto auto;
+    background-color: var(--color-background);
+    padding: 0 var(--space-lg);
+    height: var(--menu-height);
 
-    &__logo {
-        margin-right: 2rem;
+    &__logo_nav {
+        display: flex;
+        align-items: center;
+        gap: var(--space-4xl);
     }
+    &__logo-txt {
+        font-size:var(--font-size-h5);
+    }
+    &__nav li{
+        padding: var(--space-xs) var(--space-md);
+    }
+
+    &__nav {
+        display: flex;
+        gap: var(--space-sd);
+
+        &-notification {
+            position: relative;
+        }
+    }
+    
 
     &__actions {
         display: flex;

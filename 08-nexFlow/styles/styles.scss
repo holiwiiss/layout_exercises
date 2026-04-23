@@ -1,7 +1,4 @@
-@use "base/index";
-@use "layout";
-
-.center-content {
-    // Ancho max: 948px;
-    
-}
+@use "./base";
+@use "./vars";
+@use "./layout";
+@use "./components"

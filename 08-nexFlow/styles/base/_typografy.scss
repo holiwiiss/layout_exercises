@@ -1,0 +1,56 @@
+h1 {
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-semibold)
+}
+
+h2 {
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-semibold)
+}
+
+h3 {
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-semibold)
+}
+
+h4 {
+    font-size: var(--font-size-h4);
+    font-weight: var(--font-semibold)
+}
+
+h5 {
+    font-size: var(--font-size-h5);
+    font-weight: var(--font-semibold)
+}
+
+h6 {
+    font-size: var(--font-size-h6);
+    font-weight: var(--font-semibold);
+}
+
+p{
+    font-size: var(--font-size-m);
+    font-weight: var(--font-medium);
+}
+.p-size_l {
+    font-size: var(--font-size-l);
+    font-weight: var(--font-medium);
+}
+
+.p-size_s {
+    font-size: var(--font-size-s);
+    font-weight: var(--font-medium);
+}
+
+.p-size_m-bold {
+    font-weight: var(--font-semibold);
+}
+
+.caption-default {
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-medium);
+}
+.caption-bold {
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+}

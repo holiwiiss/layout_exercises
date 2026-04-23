@@ -1,0 +1,14 @@
+.topbar__nav-notification:after {
+    content: "3";
+    position: absolute;
+    inset: 0 0 auto auto;
+    height: 16px;
+    width: 16px;
+    background-color: var(--color-dark-details);
+    color: var(--color-background);
+    font-size: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-lg);
+}
