@@ -8,43 +8,43 @@
 </head>
 <body>
     <div class="topbar">
-        <div class="topbar__logo_nav">
-            <p class="topbar__logo-txt">NexFlow</p>
-        
-            <nav>
-                <ul class="topbar__nav">
-                    <li><a>Integrations</a></li>
-                    <li><a>Changelog</a></li>
-                    <li><a>Help</a></li>
-                    <li class="topbar__nav-notification"><a>Careers</a></li>
-                    <li><a>Pricing</a></li>
-                </ul>
+        <div class="topbar__left">
+            <p class="topbar__logo">NexFlow</p>
+            <nav class="nav">
+                <a href="#" class="nav__item">Integrations</a>
+                <a href="#" class="nav__item">Changelog</a>
+                <a href="#" class="nav__item">Help</a>
+                <a href="#" class="nav__item nav__item--notification">Careers</a>
+                <a a href="#" class="nav__item">Pricing</a>
             </nav>
         </div>
+
         <div class="topbar__actions">
-            <button class="btn-topbar btn-secondary">Sign In</button>
-            <button class="btn-topbar btn-primary">Start for free</button>
+            <a href="#" class="btn btn--secondary btn--small">Sign In</a>
+            <a href="#" class="btn btn--small">Start for free</a>
         </div>
     </div>
 
-    <main class="landing-main">
-        <header class="landing-header">
-            <div class="landing-header_join">
-                <div class="landing-header_join-date">
-                    <p>Aug 4th</p>
-                </div>
-                <div class="landing-header_join-txt">
-                    <p>In SF? Join our in-person onboardings</p>
-                    <img src="./images/arrow.png">
-                </div>
-            </div>
-            <h1>Automate your <br> dev workflows. Finally.</h1>
-            <p class="p-landing__header">Connect GitHub, Jira, Slack and Notion in minutes.<br> No code required.</p>
+    <main class="landing">
 
-            <div class="landing-header_btn-container">
-                <button class="btn-standar btn-primary">Start building for free</button>
-                <button class="btn-standar btn-secondary">See how it works</button>
+        <header class="landing__header">
+
+            <div class="promo-badge">
+                <span class="promo-badge__date"> Aug 4th </span>
+                <span class="promo-badge__text">
+                    In SF? Join our in-person onboardings
+                    <img src="./images/arrow.png">
+                </span>
             </div>
+
+            <h1>Automate your <br> dev workflows. Finally.</h1>
+            <p class="landing__description">Connect GitHub, Jira, Slack and Notion in minutes.<br> No code required.</p>
+
+            <div class="landing__actions">
+                <button class="btn">Start building for free</button>
+                <button class="btn btn--secondary">See how it works</button>
+            </div>
+            
         </header>
         <img src="./images/video.png" class="landing-main__video">
         <img src="./images/brands.png"

@@ -10,30 +10,21 @@
     padding: 0 var(--space-lg);
     height: var(--menu-height);
 
-    &__logo_nav {
+    &__left {
         display: flex;
         align-items: center;
-        gap: var(--space-4xl);
+        gap: var(--space-3xl);
     }
-    &__logo-txt {
+
+    &__logo {
         font-size:var(--font-size-h5);
+        font-weight: var(--font-semibold);
     }
-    &__nav li{
-        padding: var(--space-xs) var(--space-md);
-    }
-
-    &__nav {
-        display: flex;
-        gap: var(--space-sd);
-
-        &-notification {
-            position: relative;
-        }
-    }
-    
 
     &__actions {
         display: flex;
-        gap: 1rem;
+        gap: var(--space-md);
     }
 }
+
+

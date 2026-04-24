@@ -1,4 +1,4 @@
-.landing-main {
+.landing {
     background-color: var(--color-background-subtle);
     display: flex;
     flex-direction: column;
@@ -6,7 +6,7 @@
     justify-content: center;
 }
 
-.landing-header {
+.landing__header {
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -15,40 +15,18 @@
     padding: var(--space-3xl);
     padding-left: calc((1200px - 906px) / 2);
     padding-right: calc((1200px - 906px) / 2);
+    gap: var(--space-md);
     text-align: center;
 }
 
-.landing-header_join {
-    display: flex;
-    align-items: center;
-    background-color:var(--color-details);
-    border-radius: var(--radius-xl);
-    padding: var(--space-sm);
-    gap: var(--space-sm);
-    margin-bottom: var(--space-lg);
-
-    &-date {
-        background-color: var(--color-dark-details);
-        
-        padding: var(--space-xs) var(--space-sm);
-        border-radius: var(--radius-xl);
-    }
-    &-date p{
-        color: var(--color-background);
-    }
-    &-txt {
-        display: flex;
-    }
-}
-
-.p-landing__header {
+.landing__description {
     font-size: var(--font-size-h5);
 }
 
-.landing-header_btn-container {
+.landing__actions {
     margin-top: var(--space-lg);
     display: flex;
-    gap:var(--space-sm);
+    gap:var(--space-md);
 }
 
 

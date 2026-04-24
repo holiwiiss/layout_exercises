@@ -1,0 +1,19 @@
+.promo-badge {
+    display: flex;
+    align-items: center;
+    background-color:var(--color-details);
+    border-radius: var(--radius-xl);
+    padding: var(--space-xs);
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+
+    &__date {
+        background-color: var(--color-dark-details);
+        color: var(--color-background);
+        padding: var(--space-xs) var(--space-sm);
+        border-radius: var(--radius-xl);
+    }
+    &__text {
+        display: flex;
+    }
+}
