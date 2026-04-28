@@ -4,6 +4,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    gap: var(--space-4xl);
 }
 
 .landing__header {
@@ -12,9 +13,8 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: var(--space-3xl);
-    padding-left: calc((1200px - 906px) / 2);
-    padding-right: calc((1200px - 906px) / 2);
+    padding: var(--space-2xl);
+   
     gap: var(--space-md);
     text-align: center;
 }
@@ -28,10 +28,35 @@
     display: flex;
     gap:var(--space-md);
 }
-
+.video-brands__container{
+    display: flex;
+    flex-direction: column;
+    gap:0;
+}
+.landing-cuadricula {
+    margin-top: var(--space-lg);
+    display: flex;
+    justify-content: center;
+    padding: var(--space-2xl) 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-background-subtle);
+    background-image:
+        linear-gradient(to right, var(--color-lines) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--color-lines), transparent 1px);
+    background-size: 80px 30px;
+    box-shadow: inset 0 0 50px 20px var(--color-background-subtle);
+}
 
 .landing-main__video {
-    width: 1264px;
-    height: 650px;
-    cursor: pointer;
+    width: 950px;
+    height: 535px;
+}
+
+.brands__container {
+    padding: 0 var(--space-6xl);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-3xl);
 }
